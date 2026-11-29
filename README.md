@@ -19,7 +19,7 @@ Portable, CLI-agnostic skills for frontier coding agents (`Claude Code`, `Codex`
 | [write-agent-prompts](skills/write-agent-prompts/SKILL.md) | Standalone or campaign | Write guidance and unfold context-specific skills for capable peer agents using high-salience technical referents, partial evaluation, and pragmatic compression. |
 | [write-plans](skills/write-plans/SKILL.md) | Standalone | Write engineering plans that preserve intent, verified facts, a useful method repertoire, and decision criteria across context changes. |
 
-The property-testing skills accompany [Property Testing with Agent Swarms](https://recursion.wtf/posts/agents-and-property-tests/), [Architecting Property-Testing Swarms](https://recursion.wtf/posts/architecting-property-testing-swarms/), and [Maintainer Sympathy](https://recursion.wtf/posts/maintainer-sympathy/). This repository holds the canonical versions; the [original gist](https://gist.github.com/inanna-malick/4e042889df0d8737794a875dda7c8f3c) remains available for existing links.
+The property-testing skills accompany [Property Testing with Agent Swarms](https://recursion.wtf/posts/agents-and-property-tests/), [Scaling Property-Testing Swarms](https://recursion.wtf/posts/proptest-swarms/), and [Maintainer Sympathy](https://recursion.wtf/posts/maintainer-sympathy/). This repository holds the canonical versions; the [original gist](https://gist.github.com/inanna-malick/4e042889df0d8737794a875dda7c8f3c) remains available for existing links.
 
 ### Installation and Entry Points
 
