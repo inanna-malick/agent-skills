@@ -5,7 +5,7 @@ description: "Write prompts and skills for capable peer agents using high-salien
 
 # Write Agent Prompts
 
-Write for a capable peer. Load as many distinct, relevant, high-salience referents as possible, including adjacent methods and ways of seeing. Use common ground to compress exposition and make room for breadth; use structural relationships to make that repertoire composable. This skill demonstrates the technique on prompt construction itself; reproduce the technique in the target domain.
+Write for a capable peer. Load distinct, relevant, high-salience technical referents, including adjacent methods and ways of seeing. Use common ground to compress exposition and make room for breadth; use structural relationships to make that repertoire composable. This skill demonstrates the technique on prompt construction itself; reproduce the technique in the target domain.
 
 **Common ground; audience design; pragmatic compression.** Use the recipient's shared technical vocabulary. An established concept can carry a family of methods, assumptions, examples, and failure modes. Spend explanation on local distinctions that change its application. Ground ambiguous terms; expand unfamiliar acronyms. Prefer recognized terminology and clear relationships to invented labels or cryptic shorthand.
 
